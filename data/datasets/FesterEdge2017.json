@@ -4,7 +4,7 @@
   "source": "catalysis-hub",
   "featured": false,
   "has_d3": false,
-  "last_updated": "2026-12-01T01:54:24.694092Z",
+  "last_updated": "2026-12-07T17:09:20.893268Z",
   "reaction_count": 16,
   "adsorbates": [
     "HO",
@@ -1121,6 +1121,107 @@
         "MAE_total_eV": 0.4990260709172109,
         "MAE_normal_eV": 0.5596278577050099,
         "MAE_single_eV": 0.5116754586679528
+      }
+    },
+    "MACE-MH-1-OC20": {
+      "original_name": "MACE-MH-1-OC20",
+      "normal_rate_pct": 50.0,
+      "adsorbate_migration_rate_pct": 6.25,
+      "anomaly_rates_pct": {
+        "total": 43.75,
+        "reproduction_failure": 0.0,
+        "unphysical_relaxation": 43.75,
+        "energy_anomaly": 0.0
+      },
+      "MAE_total_eV": 0.8727038740055492,
+      "MAE_normal_eV": 0.7546195113306509,
+      "MAE_single_eV": 0.7913780967168177,
+      "ADwT_pct": 72.8188775510204,
+      "AMDwT_pct": 66.16610738255034,
+      "num_total": 16,
+      "time_total_s": 127.4444453716278,
+      "time_per_step_s": 0.051680634781682,
+      "steps_total": 2466,
+      "plots": {
+        "multi_total": "FesterEdge2017/MACE-MH-1-OC20/multi/total.png",
+        "multi_normal": "FesterEdge2017/MACE-MH-1-OC20/multi/normal.png",
+        "multi_total_shifted": "FesterEdge2017/MACE-MH-1-OC20/multi/total_shifted.png",
+        "multi_normal_shifted": "FesterEdge2017/MACE-MH-1-OC20/multi/normal_shifted.png"
+      },
+      "adsorbate_breakdown": {
+        "HO": {
+          "MAE_total": 1.106457373136261,
+          "MAE_normal": 0.7132604846207565,
+          "MAE_single": 0.9989285033913594,
+          "ADwT": 71.66666666666667,
+          "AMDwT": 68.0760626398209,
+          "num_total": 6,
+          "num_normal": 3,
+          "num_anomaly_total": 3,
+          "num_reproduction_failure": 0,
+          "num_unphysical_relaxation": 3,
+          "num_adsorbate_migration": 0,
+          "num_energy_anomaly": 0,
+          "shift_eV": null,
+          "n_fit": 3,
+          "MAE_total_shifted": 1.106457373136261,
+          "MAE_normal_shifted": 0.7132604846207565,
+          "num_normal_shifted": 3,
+          "num_energy_anomaly_shifted": 0
+        },
+        "O": {
+          "MAE_total": 0.8445801527555572,
+          "MAE_normal": 0.6506825587589974,
+          "MAE_single": 0.7692760180635547,
+          "ADwT": 71.53061224489795,
+          "AMDwT": 66.78411633109613,
+          "num_total": 6,
+          "num_normal": 3,
+          "num_anomaly_total": 3,
+          "num_reproduction_failure": 0,
+          "num_unphysical_relaxation": 3,
+          "num_adsorbate_migration": 0,
+          "num_energy_anomaly": 0,
+          "shift_eV": null,
+          "n_fit": 3,
+          "MAE_total_shifted": 0.8445801527555572,
+          "MAE_normal_shifted": 0.6506825587589974,
+          "num_normal_shifted": 3,
+          "num_energy_anomaly_shifted": 0
+        },
+        "HO2": {
+          "MAE_total": 0.5642592071844694,
+          "MAE_normal": 0.9725634802529726,
+          "MAE_single": 0.5132056046848996,
+          "ADwT": 76.4795918367347,
+          "AMDwT": 62.3741610738255,
+          "num_total": 4,
+          "num_normal": 2,
+          "num_anomaly_total": 1,
+          "num_reproduction_failure": 0,
+          "num_unphysical_relaxation": 1,
+          "num_adsorbate_migration": 1,
+          "num_energy_anomaly": 0,
+          "shift_eV": null,
+          "n_fit": 2,
+          "MAE_total_shifted": 0.5642592071844694,
+          "MAE_normal_shifted": 0.9725634802529726,
+          "num_normal_shifted": 2,
+          "num_energy_anomaly_shifted": 0
+        }
+      },
+      "shifted": {
+        "normal_rate_pct": 50.0,
+        "adsorbate_migration_rate_pct": 6.25,
+        "anomaly_rates_pct": {
+          "total": 43.75,
+          "reproduction_failure": 0.0,
+          "unphysical_relaxation": 43.75,
+          "energy_anomaly": 0.0
+        },
+        "MAE_total_eV": 0.8727038740055492,
+        "MAE_normal_eV": 0.7546195113306509,
+        "MAE_single_eV": 0.7913780967168177
       }
     },
     "MACE-MH-1-OMAT": {

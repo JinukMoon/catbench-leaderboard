@@ -4,7 +4,7 @@
   "source": "catalysis-hub",
   "featured": false,
   "has_d3": false,
-  "last_updated": "2026-12-01T01:55:16.000070Z",
+  "last_updated": "2026-12-07T17:10:07.509409Z",
   "reaction_count": 64,
   "adsorbates": [
     "OH"
@@ -679,6 +679,67 @@
         "MAE_total_eV": 0.3007463729641951,
         "MAE_normal_eV": 0.127518280062605,
         "MAE_single_eV": 0.1672111118417154
+      }
+    },
+    "MACE-MH-1-OC20": {
+      "original_name": "MACE-MH-1-OC20",
+      "normal_rate_pct": 71.875,
+      "adsorbate_migration_rate_pct": 0.0,
+      "anomaly_rates_pct": {
+        "total": 28.125,
+        "reproduction_failure": 0.0,
+        "unphysical_relaxation": 28.125,
+        "energy_anomaly": 0.0
+      },
+      "MAE_total_eV": 0.4767185571981297,
+      "MAE_normal_eV": 0.2223536116040578,
+      "MAE_single_eV": 0.2434985432798551,
+      "ADwT_pct": 76.82716836734694,
+      "AMDwT_pct": 80.40897651006712,
+      "num_total": 64,
+      "time_total_s": 367.1474678516388,
+      "time_per_step_s": 0.06584423741959088,
+      "steps_total": 5576,
+      "plots": {
+        "multi_total": "SarkerMechanistic2024/MACE-MH-1-OC20/multi/total.png",
+        "multi_normal": "SarkerMechanistic2024/MACE-MH-1-OC20/multi/normal.png",
+        "multi_total_shifted": "SarkerMechanistic2024/MACE-MH-1-OC20/multi/total_shifted.png",
+        "multi_normal_shifted": "SarkerMechanistic2024/MACE-MH-1-OC20/multi/normal_shifted.png"
+      },
+      "adsorbate_breakdown": {
+        "OH": {
+          "MAE_total": 0.4767185571981297,
+          "MAE_normal": 0.2223536116040578,
+          "MAE_single": 0.2434985432798551,
+          "ADwT": 76.82716836734694,
+          "AMDwT": 80.40897651006712,
+          "num_total": 64,
+          "num_normal": 46,
+          "num_anomaly_total": 18,
+          "num_reproduction_failure": 0,
+          "num_unphysical_relaxation": 18,
+          "num_adsorbate_migration": 0,
+          "num_energy_anomaly": 0,
+          "shift_eV": 0.164507531983503,
+          "n_fit": 46,
+          "MAE_total_shifted": 0.390704625211218,
+          "MAE_normal_shifted": 0.1241395582288116,
+          "num_normal_shifted": 46,
+          "num_energy_anomaly_shifted": 0
+        }
+      },
+      "shifted": {
+        "normal_rate_pct": 71.875,
+        "adsorbate_migration_rate_pct": 0.0,
+        "anomaly_rates_pct": {
+          "total": 28.125,
+          "reproduction_failure": 0.0,
+          "unphysical_relaxation": 28.125,
+          "energy_anomaly": 0.0
+        },
+        "MAE_total_eV": 0.390704625211218,
+        "MAE_normal_eV": 0.1241395582288116,
+        "MAE_single_eV": 0.1575771224362349
       }
     },
     "MACE-MH-1-OMAT": {

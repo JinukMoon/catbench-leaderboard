@@ -4,7 +4,7 @@
   "source": "catalysis-hub",
   "featured": true,
   "has_d3": false,
-  "last_updated": "2026-12-01T01:54:16.608237Z",
+  "last_updated": "2026-12-07T17:09:11.247349Z",
   "reaction_count": 325,
   "adsorbates": [
     "O",
@@ -900,6 +900,87 @@
         "MAE_total_eV": 0.3785630814956586,
         "MAE_normal_eV": 0.2214629440161079,
         "MAE_single_eV": 0.2191303136337619
+      }
+    },
+    "MACE-MH-1-OC20": {
+      "original_name": "MACE-MH-1-OC20",
+      "normal_rate_pct": 77.23076923076924,
+      "adsorbate_migration_rate_pct": 2.461538461538462,
+      "anomaly_rates_pct": {
+        "total": 20.30769230769231,
+        "reproduction_failure": 8.615384615384615,
+        "unphysical_relaxation": 10.76923076923077,
+        "energy_anomaly": 0.9230769230769231
+      },
+      "MAE_total_eV": 0.6205996630947571,
+      "MAE_normal_eV": 0.2418671127241396,
+      "MAE_single_eV": 0.2660942459747481,
+      "ADwT_pct": 75.1677655677657,
+      "AMDwT_pct": 79.93209430390654,
+      "num_total": 325,
+      "time_total_s": 3049.39733338356,
+      "time_per_step_s": 0.03154244417832306,
+      "steps_total": 96676,
+      "plots": {
+        "multi_total": "ComerGeneralized2024/MACE-MH-1-OC20/multi/total.png",
+        "multi_normal": "ComerGeneralized2024/MACE-MH-1-OC20/multi/normal.png",
+        "multi_total_shifted": "ComerGeneralized2024/MACE-MH-1-OC20/multi/total_shifted.png",
+        "multi_normal_shifted": "ComerGeneralized2024/MACE-MH-1-OC20/multi/normal_shifted.png"
+      },
+      "adsorbate_breakdown": {
+        "OH": {
+          "MAE_total": 0.4812345813729249,
+          "MAE_normal": 0.2407414755999954,
+          "MAE_single": 0.2351880896579863,
+          "ADwT": 74.97621134343342,
+          "AMDwT": 80.24313418701166,
+          "num_total": 163,
+          "num_normal": 129,
+          "num_anomaly_total": 29,
+          "num_reproduction_failure": 15,
+          "num_unphysical_relaxation": 13,
+          "num_adsorbate_migration": 5,
+          "num_energy_anomaly": 1,
+          "shift_eV": 0.1122563243395116,
+          "n_fit": 130,
+          "MAE_total_shifted": 0.4736231396900722,
+          "MAE_normal_shifted": 0.2184223714135856,
+          "num_normal_shifted": 129,
+          "num_energy_anomaly_shifted": 1
+        },
+        "O": {
+          "MAE_total": 0.7608250230988227,
+          "MAE_normal": 0.243057335584915,
+          "MAE_single": 0.297191181034206,
+          "ADwT": 75.36050222558123,
+          "AMDwT": 79.61913442152259,
+          "num_total": 162,
+          "num_normal": 122,
+          "num_anomaly_total": 37,
+          "num_reproduction_failure": 13,
+          "num_unphysical_relaxation": 22,
+          "num_adsorbate_migration": 3,
+          "num_energy_anomaly": 2,
+          "shift_eV": -0.07414371629438365,
+          "n_fit": 124,
+          "MAE_total_shifted": 0.7465514595227555,
+          "MAE_normal_shifted": 0.2515794255351433,
+          "num_normal_shifted": 123,
+          "num_energy_anomaly_shifted": 1
+        }
+      },
+      "shifted": {
+        "normal_rate_pct": 77.53846153846153,
+        "adsorbate_migration_rate_pct": 2.461538461538462,
+        "anomaly_rates_pct": {
+          "total": 20.0,
+          "reproduction_failure": 8.615384615384615,
+          "unphysical_relaxation": 10.76923076923077,
+          "energy_anomaly": 0.6153846153846154
+        },
+        "MAE_total_eV": 0.6096674098835944,
+        "MAE_normal_eV": 0.234606171639584,
+        "MAE_single_eV": 0.2583970546631949
       }
     },
     "MACE-MH-1-OMAT": {
